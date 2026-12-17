@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificado Oficial | Tu Marca</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body {
+      background: radial-gradient(circle at top, #1e293b 0%, #090d16 100%);
+      color: #f8fafc; min-height: 100vh; display: flex; justify-content: center; align-items: center;
+      padding: 20px;
+    }
+    .card {
+      background: rgba(15, 23, 42, 0.9); border: 1px solid #334155; border-radius: 24px;
+      max-width: 390px; width: 100%; padding: 28px 22px; text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    }
+    .brand { font-size: 11px; letter-spacing: 3px; color: #94a3b8; text-transform: uppercase; margin-bottom: 10px; }
+    .badge {
+      display: inline-block; background: rgba(16, 185, 129, 0.15); color: #34d399;
+      border: 1px solid #10b981; font-size: 11px; font-weight: 700; padding: 5px 12px;
+      border-radius: 20px; letter-spacing: 0.5px; text-transform: uppercase;
+    }
+    .product-img {
+      width: 220px; height: 220px; object-fit: contain; margin: 22px auto; display: block;
+      filter: drop-shadow(0 12px 18px rgba(56, 189, 248, 0.25));
+    }
+    h1 { font-size: 24px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 4px; }
+    .edition { color: #38bdf8; font-weight: 700; font-size: 13px; letter-spacing: 1px; margin-bottom: 18px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px; text-align: left; }
+    .spec { background: #1e293b; padding: 10px 12px; border-radius: 12px; border: 1px solid #334155; }
+    .spec span { display: block; font-size: 10px; color: #94a3b8; text-transform: uppercase; }
+    .spec strong { font-size: 13px; color: #f1f5f9; }
+    .btn {
+      display: block; width: 100%; background: #2563eb; color: #fff; text-decoration: none;
+      padding: 14px; border-radius: 12px; font-weight: 700; font-size: 14px; transition: 0.2s;
+    }
+    .btn:hover { background: #1d4ed8; }
+    .footer { margin-top: 16px; font-size: 11px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand">TU MARCA OFICIAL</div>
+    <div class="badge">&#10003; Autenticidad Verificada</div>
+    <!-- Coloca la foto de tu muñeco en la misma carpeta con el nombre muneco.png -->
+    <img src="muneco.png" alt="Muñeco Edición Limitada" class="product-img">
+    <h1>NOMBRE DEL MUÑECO</h1>
+    <div class="edition">EDICIÓN LIMITADA &bull; PIEZA #001 / 100</div>
+    <div class="grid">
+      <div class="spec"><span>Material</span><strong>Vinilo / Resina</strong></div>
+      <div class="spec"><span>Altura</span><strong>18 cm</strong></div>
+      <div class="spec"><span>Lanzamiento</span><strong>2026</strong></div>
+      <div class="spec"><span>Serie</span><strong>Génesis Vol. 1</strong></div>
+    </div>
+    <a href="https://www.instagram.com/valentino._tattoo?bqrl=MW01aHBhdHc5MHJpMg==" class="btn">Visitar Tienda Oficial</a>
+    <div class="footer">Chip NFC Encriptado &bull; Registro Único de Colección</div>
+  </div>
+</body>
+</html>
